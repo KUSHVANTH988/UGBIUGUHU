@@ -214,6 +214,20 @@ nav a.active{color:var(--green)}
 .media .ph{width:100%;height:100%;background-size:cover;background-position:center;transition:transform .9s var(--ease)}
 .media:hover .ph{transform:scale(1.08)}
 
+/* Chakrin word-wheel animation (About section) */
+.cw{position:relative;overflow:hidden;container-type:inline-size;color:#fff;background:radial-gradient(90% 75% at 50% 32%,#4a7d12 0%,#325906 45%,#1D3D25 100%)}
+.cw-top{display:none}
+.cw-glow{position:absolute;left:50%;top:30%;width:95%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.34) 0%,rgba(255,255,255,.1) 35%,transparent 66%);animation:cwBreath 4s ease-in-out infinite}
+.cw-tile{position:absolute;left:50%;top:30%;width:72%;padding:6% 5%;transform:translate(-50%,-50%);background:#fff;border-radius:14px;box-shadow:0 0 0 6px rgba(255,255,255,.14),0 20px 40px -14px rgba(0,0,0,.55);animation:cwZoom 4s ease-in-out infinite}
+.cw-tile img{display:block;width:100%;height:auto}
+.cw-arrow{position:absolute;left:50%;top:57%;width:clamp(24px,7cqw,40px);transform:translate(-50%,-50%) rotate(90deg);fill:#D3520A;filter:drop-shadow(0 0 10px rgba(211,82,10,.8));animation:cwNudge 2.6s ease-in-out infinite}
+.cw-wheel{position:absolute;left:0;right:0;top:75%;height:0;list-style:none;margin:0;padding:0;perspective:700px}
+.cw-wheel li{position:absolute;left:50%;top:0;white-space:nowrap;font-family:Georgia,'Times New Roman',serif;font-size:clamp(18px,5.4cqw,30px);line-height:1;margin-top:-.5em;transform-origin:50% 50%;transition:transform .9s cubic-bezier(.22,.61,.36,1),opacity .9s;will-change:transform,opacity}
+.cw-wheel li.on{color:#fff;text-shadow:0 0 18px rgba(255,255,255,.4)}
+@keyframes cwZoom{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.07)}}
+@keyframes cwBreath{0%,100%{opacity:.75;transform:translate(-50%,-50%) scale(.95)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.06)}}
+@keyframes cwNudge{0%,100%{transform:translate(-50%,-50%) rotate(90deg)}50%{transform:translate(-50%,-25%) rotate(90deg)}}
+
 /* Services */
 .svc-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);overflow:hidden;transition:transform .45s var(--ease),border-color .45s var(--ease),box-shadow .45s var(--ease);display:flex;flex-direction:column}
 .svc-img{aspect-ratio:16/10;overflow:hidden}
@@ -248,7 +262,7 @@ nav a.active{color:var(--green)}
 #products{background:#fff}
 #products .section-head{margin-bottom:34px}
 #products .section-title{font-size:clamp(28px,3.4vw,44px)}
-#prodGrid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+#prodGrid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
 .prod-card{
   border:1px solid var(--border);
   border-radius:8px;
@@ -609,9 +623,6 @@ body.page-ready header{
             <div class="mega-col">
               <h3>Testing &amp; Infrastructure</h3>
               <ul>
-                <li><a href="antenna-test-ranges.html">Antenna Test Ranges (NFTR / FFTR)</a></li>
-                <li><a href="emi-emc-test-support.html">EMI / EMC Test Support</a></li>
-                <li><a href="environmental-thermal-testing.html">Environmental &amp; Thermal Testing</a></li>
                 <li><a href="functional-electrical-validation.html">Functional &amp; Electrical Validation</a></li>
                 <li><a href="product-qualification-support.html">Product Qualification Support</a></li>
               </ul>
@@ -623,7 +634,7 @@ body.page-ready header{
               <ul>
                 <li><a href="defence-aerospace.html">Defence &amp; Aerospace</a></li>
                 <li><a href="naval-systems.html">Naval Systems</a></li>
-                <li><a href="naval-systems.html">UAVs &amp; Unmanned Systems</a></li>
+                <li><a href="uavs-unmanned-systems.html">UAVs &amp; Unmanned Systems</a></li>
                 <li><a href="telecom-radar-sensing.html">Telecom &amp; Radar Sensing</a></li>
                 <li><a href="industrial-energy-systems.html">Industrial &amp; Energy Systems</a></li>
               </ul>
@@ -649,17 +660,17 @@ body.page-ready header{
         <div class="reveal-line"><span class="hero-sub hero-el">Advanced Research Systems</span></div>
         <p class="hero-desc hero-el">Engineering advanced electronic, RF, power and embedded solutions for mission-critical applications across defence, aerospace, naval, telecom, and industrial sectors.</p>
         <div class="hero-actions">
-          <a href="index.html" class="btn btn-primary hero-btn">Explore Solutions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="products.html" class="btn btn-primary hero-btn">Explore Solutions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <a href="contact.html" class="btn btn-ghost hero-btn">Contact Us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
       </div>
       <div class="hero-right">
         <div class="slider" id="slider">
           <div class="slides">
-            <div class="slide active"><div class="ph" data-u="https://images.unsplash.com/photo-1535329974905-5de1dd801423?auto=format&fit=crop&w=1000&h=800&q=80" data-fb="https://picsum.photos/seed/chakrin-jet/1000/800"></div><div class="slide-caption"><h3>Innovating Today · Securing Tomorrow</h3></div></div>
-            <div class="slide"><div class="ph" data-u="https://images.unsplash.com/photo-1642998188575-3285ae20adda?auto=format&fit=crop&w=1000&h=800&q=80" data-fb="https://picsum.photos/seed/chakrin-radar/1000/800"></div><div class="slide-caption"><h3>Precision RF &amp; Microwave Systems</h3></div></div>
-            <div class="slide"><div class="ph" data-u="https://images.unsplash.com/photo-1508530786855-dfea35260b8d?auto=format&fit=crop&w=1000&h=800&q=80" data-fb="https://picsum.photos/seed/chakrin-naval/1000/800"></div><div class="slide-caption"><h3>Naval-Grade Power Electronics</h3></div></div>
-            <div class="slide"><div class="ph" data-u="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=1000&h=800&q=80" data-fb="https://picsum.photos/seed/chakrin-drone/1000/800"></div><div class="slide-caption"><h3>Autonomous UAV Platforms</h3></div></div>
+            <div class="slide active"><div class="ph" data-u="images/su30mki.jpg"></div><div class="slide-caption"><h3>Innovating Today · Securing Tomorrow</h3></div></div>
+            <div class="slide"><div class="ph" data-u="images/radar-systems.jpg"></div><div class="slide-caption"><h3>Precision RF &amp; Microwave Systems</h3></div></div>
+            <div class="slide"><div class="ph" data-u="images/power-supplies.jpg"></div><div class="slide-caption"><h3>Mission-Grade Power Electronics</h3></div></div>
+            <div class="slide"><div class="ph" data-u="images/radomes.jpg"></div><div class="slide-caption"><h3>Advanced Composite Radomes</h3></div></div>
           </div>
           <button class="slide-arrow prev" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 18l-6-6 6-6"/></svg></button>
           <button class="slide-arrow next" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg></button>
@@ -693,7 +704,16 @@ body.page-ready header{
       <p>Chakrin Advanced Research Systems designs and delivers next-generation electronic, RF, power and embedded solutions for the toughest operating environments. From concept to qualified hardware, our multidisciplinary teams bring together deep domain expertise, indigenous technology and rigorous quality to serve defence, aerospace and naval programmes.</p>
       <a href="about.html" class="btn btn-primary">Read More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
-    <div class="media will-reveal"><div class="ph" data-u="https://images.unsplash.com/photo-1642998188575-3285ae20adda?auto=format&fit=crop&w=900&h=760&q=80" data-fb="https://picsum.photos/seed/chakrin-about/900/760"></div></div>
+    <div class="media cw will-reveal" role="img" aria-label="Chakrin engineering capabilities">
+      <div class="cw-top">Design · Develop · Deliver</div>
+      <div class="cw-glow"></div>
+      <div class="cw-tile"><img src="logo.png" alt="Chakrin Advanced Research Systems Pvt Ltd"></div>
+      <svg class="cw-arrow" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 5 L36 20 L6 35 L14 20 Z"/></svg>
+      <ul class="cw-wheel" id="cwWheel">
+        <li>RF &amp; Microwave</li><li>Power Electronics</li><li>Embedded Systems</li><li>Mechanical Design</li>
+        <li>Advanced Composites</li><li>Radomes</li><li>Indigenization</li><li>Prototyping</li><li>Qualification</li><li>Make in India</li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -751,7 +771,7 @@ body.page-ready header{
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About Us</a></li>
-          <li><a href="index.html">Core Capabilities</a></li>
+          <li><a href="rf-microwave-systems.html">Core Capabilities</a></li>
           <li><a href="products.html">Products</a></li>
           <li><a href="contact.html">Contact Us</a></li>
         </ul>
@@ -772,7 +792,7 @@ body.page-ready header{
           <li><a href="defence-aerospace.html">Defence</a></li>
           <li><a href="defence-aerospace.html">Aerospace</a></li>
           <li><a href="naval-systems.html">Naval Systems</a></li>
-          <li><a href="naval-systems.html">UAV &amp; Drones</a></li>
+          <li><a href="uavs-unmanned-systems.html">UAV &amp; Drones</a></li>
           <li><a href="telecom-radar-sensing.html">Telecom</a></li>
           <li><a href="industrial-energy-systems.html">Industrial &amp; Energy</a></li>
         </ul>
@@ -816,12 +836,12 @@ const TELECOM_IMG = 'https://images.unsplash.com/photo-1544197150-b99a580bb7a8?a
 const AUTOMOTIVE_IMG = 'https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&h=1000&q=85';
 
 const industries = [
-  {t:'Defence',       d:'Rugged systems for land, air and command applications.',        u:CHIP,  s:'ind-defence', href:'defence-aerospace.html'},
+  {t:'Defence',       d:'Rugged systems for land, air and command applications.',        u:'images/su30mki.jpg', s:'ind-defence', href:'defence-aerospace.html', direct:true},
   {t:'Aerospace',     d:'Flight-qualified electronics and power modules.',               u:JET,   s:'ind-aero',    href:'defence-aerospace.html'},
   {t:'Naval Systems', d:'Marine-grade hardware for surface and sub-surface fleets.',     u:SHIP,  s:'ind-naval',   href:'naval-systems.html'},
-  {t:'RF & Microwave',d:'High-frequency subsystems and antenna solutions.',              u:DISH,  s:'ind-rf',      href:'telecom-radar-sensing.html'},
+  {t:'RF & Microwave',d:'High-frequency subsystems and antenna solutions.',              u:'images/radar-systems.jpg', s:'ind-rf', href:'rf-microwave-systems.html', direct:true},
   {t:'UAV & Drones',  d:'Autonomous platforms and onboard avionics.',                    u:DRONE, s:'ind-uav',     href:'uavs-unmanned-systems.html'},
-  {t:'Power Systems', d:'Efficient, resilient power conversion at scale.',               u:BLUE,  s:'ind-power',   href:'industrial-energy-systems.html'},
+  {t:'Power Systems', d:'Efficient, resilient power conversion at scale.',               u:'images/power-supplies.jpg', s:'ind-power', href:'industrial-energy-systems.html', direct:true},
   {t:'Telecom',       d:'Reliable RF, antenna and communication solutions for connected networks.', u:TELECOM_IMG, fb:'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&h=1000&q=90', s:'ind-telecom', href:'telecom-radar-sensing.html', direct:true},
   {t:'Automotive',    d:'Rugged electronics, embedded systems and power solutions for intelligent vehicles.', u:AUTOMOTIVE_IMG, s:'ind-automotive', href:'industrial-energy-systems.html', direct:true},
 ];
@@ -834,12 +854,11 @@ const services = [
   {t:'Manufacturing Support', d:'DFM, qualification and low-volume production management.',                                u:DRONE, s:'svc-mfg'},
 ];
 const products = [
-  {t:'RF & Microwave Systems', d:'Precision RF and microwave modules for advanced communication and sensing applications.', img:'https://www.datapatternsindia.com/product/rf/rfbig2.jpg'},
-  {t:'Power Electronics Solutions', d:'High-efficiency power conversion and rugged power electronics assemblies.', img:'https://www.ise.fraunhofer.de/en/business-areas/power-electronics-and-grids/jcr%3Acontent/stage/stageParsys/stage_slide_copy_cop/image.img.jpg/1705410693436/Leistungselektronik-fuer-Elektromobilitaet.jpg'},
-  {t:'Embedded Computing', d:'Compact embedded computing platforms for control, processing and intelligent systems.', img:'https://www.icnexus.com.tw/wp-content/uploads/2024/07/img_03.png'},
-  {t:'Communication Systems', d:'Rugged communication electronics and integrated communication modules.', img:'https://mei.com.pk/assets/images/shop/grid/a_002.png'},
-  {t:'Test & Measurement Equipment', d:'Professional electronic test and measurement solutions for engineering validation.', img:'https://www.umel.fekt.vut.cz/sites/default/files/obrazky/2020/04/umel-12.jpg'},
-  {t:'Custom Engineering Solutions', d:'Application-specific engineering, interconnect and electronics solutions.', img:'https://static.wixstatic.com/media/643990_39a2d67c15ad45b2a9645717ebb4a49d~mv2.png/v1/fill/w_979%2Ch_1000%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01/643990_39a2d67c15ad45b2a9645717ebb4a49d~mv2.png'}
+  {t:'RF & Microwave Systems', d:'Precision RF and microwave modules for advanced communication and sensing applications.', img:'images/rf-components.jpg', href:'rf-microwave-systems.html'},
+  {t:'Power Electronics Solutions', d:'High-efficiency power conversion and rugged power electronics assemblies.', img:'images/power-supplies.jpg', href:'power-electronics-conversion.html'},
+  {t:'Embedded Computing', d:'Compact embedded computing platforms for control, processing and intelligent systems.', img:'images/embedded-pcb.jpg', href:'embedded-systems-control.html'},
+  {t:'Communication Systems', d:'Rugged communication electronics and integrated communication modules.', img:'images/comm-modules.jpg', href:'telecom-radar-sensing.html'},
+  {t:'Custom Engineering Solutions', d:'Application-specific engineering, interconnect and electronics solutions.', img:'images/cable-assemblies.jpg', href:'electromechanical-integration.html'}
 ];
 const features = [
   {t:'Innovation', d:'We continuously explore new technologies, architectures and engineering approaches to solve complex problems.'},
@@ -878,7 +897,7 @@ render('prodGrid', products.map(c=>`
     <div class="prod-img"><div class="ph" style="background-image:url('${c.img}')"></div></div>
     <div class="prod-body">
       <h3>${c.t}</h3><p>${c.d}</p>
-      <a href="contact.html" class="prod-link">Learn More ${ARROW}</a>
+      <a href="${c.href}" class="prod-link">Learn More ${ARROW}</a>
     </div>
   </div>`).join(''));
 
@@ -892,6 +911,35 @@ function loadBg(el){
   t.src=u;
 }
 document.querySelectorAll('[data-u]').forEach(loadBg);
+
+/* ---------- Chakrin word wheel ---------- */
+(function(){
+  const wheel=document.getElementById('cwWheel'); if(!wheel) return;
+  const items=[...wheel.children], N=items.length; let active=0;
+  const still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const off=i=>{let d=i-active; if(d>N/2) d-=N; if(d<-N/2) d+=N; return d;};
+  const sc=a=>1-a*.12;
+  function layout(){
+    const gap=Math.max(22,wheel.clientWidth*.06), w=items.map(li=>li.offsetWidth), x={};
+    const order=items.map((_,i)=>i).sort((a,b)=>Math.abs(off(a))-Math.abs(off(b)));
+    order.forEach(i=>{
+      const d=off(i);
+      if(d===0){x[i]=0;return;}
+      const prev=items.findIndex((_,j)=>off(j)===d-Math.sign(d));
+      x[i]=x[prev]+Math.sign(d)*(w[prev]*sc(Math.abs(d)-1)/2+gap+w[i]*sc(Math.abs(d))/2);
+    });
+    items.forEach((li,i)=>{
+      const d=off(i), a=Math.abs(d);
+      li.style.transform=`translateX(-50%) translateX(${x[i]}px) rotateY(${d*28}deg) scale(${sc(a)})`;
+      li.style.opacity=a>2?0:(a===0?1:Math.max(0,.7-a*.25));
+      li.classList.toggle('on',d===0);
+    });
+  }
+  layout(); window.addEventListener('resize',layout);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(layout);
+  /* words travel left to right: the next word arrives from the left */
+  if(!still) setInterval(()=>{active=(active-1+N)%N;layout();},2200);
+})();
 
 /* ---------- Contact / phone links ---------- */
 document.querySelectorAll('[data-email]').forEach(a=>{ a.href = 'mailto:'+CONFIG.COMPANY_EMAIL; });

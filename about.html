@@ -301,8 +301,8 @@
     }
 
     .hero-rule{
-      height:1px;
-      background:#222;
+      height:3px;
+      background:linear-gradient(90deg,var(--orange) 0 22%,#222 22% 100%);
       margin-top:38px;
     }
 
@@ -321,7 +321,7 @@
     }
 
     .intro-label{
-      color:var(--green);
+      color:var(--orange);
       font-family:var(--display);
       font-size:clamp(25px,2.5vw,34px);
       line-height:1.1;
@@ -357,6 +357,7 @@
     .focus-card{
       background:#fff;
       border:1px solid var(--border);
+      border-top:4px solid var(--orange);
       border-radius:16px;
       padding:28px 26px;
       min-height:150px;
@@ -427,8 +428,8 @@
       display:flex;
       align-items:center;
       justify-content:center;
-      background:#eef7e9;
-      color:#4d8d20;
+      background:#fdeee5;
+      color:var(--orange);
       font-size:21px;
       font-weight:600;
     }
@@ -453,7 +454,7 @@
        ========================= */
     .vision{
       padding-block:clamp(62px,8vw,110px);
-      background:var(--green);
+      background:linear-gradient(120deg,#D3520A 0%,#b8460a 100%);
       color:#fff;
     }
 
@@ -468,7 +469,7 @@
       color:#fff;
     }
 
-    .vision .eyebrow::before{background:var(--orange)}
+    .vision .eyebrow::before{background:#fff}
 
     .vision h2{
       margin-top:14px;
@@ -563,7 +564,7 @@
 
     .value-card:hover{
       transform:translateY(-5px);
-      border-color:#cbdac5;
+      border-color:var(--orange);
       box-shadow:0 22px 42px -30px rgba(0,0,0,.3);
     }
 
@@ -634,7 +635,11 @@
 
     .btn-light:hover{
       transform:translateY(-3px);
+      background:var(--orange);
+      color:#fff;
     }
+
+    .cta{border-top:6px solid var(--orange)}
 
     .btn svg{
       width:16px;
@@ -974,8 +979,8 @@
               <div class="mega-col">
                 <h3>Capabilities &amp; Indigenization</h3>
                 <ul>
-                  <li><a href="electromechanical-integration.html">Indigenous Technology Development</a></li>
-                  <li><a href="indigenous-technology-development.html">Import Substitution &amp; Redesign</a></li>
+                  <li><a href="indigenous-technology-development.html">Indigenous Technology Development</a></li>
+                  <li><a href="import-substitution-redesign.html">Import Substitution &amp; Redesign</a></li>
                   <li><a href="prototype-realization.html">Prototype Realization</a></li>
                   <li><a href="build-to-specifications.html">Build to Specifications</a></li>
                   <li><a href="build-to-print-make-in-india.html">Build to Print (Make in India)</a></li>
@@ -986,9 +991,6 @@
               <div class="mega-col">
                 <h3>Testing &amp; Infrastructure</h3>
                 <ul>
-                  <li><a href="antenna-test-ranges.html">Antenna Test Ranges (NFTR / FFTR)</a></li>
-                  <li><a href="emi-emc-test-support.html">EMI / EMC Test Support</a></li>
-                  <li><a href="environmental-thermal-testing.html">Environmental &amp; Thermal Testing</a></li>
                   <li><a href="functional-electrical-validation.html">Functional &amp; Electrical Validation</a></li>
                   <li><a href="product-qualification-support.html">Product Qualification Support</a></li>
                 </ul>
@@ -1000,7 +1002,7 @@
                 <ul>
                   <li><a href="defence-aerospace.html">Defence &amp; Aerospace</a></li>
                   <li><a href="naval-systems.html">Naval Systems</a></li>
-                  <li><a href="naval-systems.html">UAVs &amp; Unmanned Systems</a></li>
+                  <li><a href="uavs-unmanned-systems.html">UAVs &amp; Unmanned Systems</a></li>
                   <li><a href="telecom-radar-sensing.html">Telecom &amp; Radar Sensing</a></li>
                   <li><a href="industrial-energy-systems.html">Industrial &amp; Energy Systems</a></li>
                 </ul>

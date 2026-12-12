@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Import Substitution &amp; Redesign | Chakrin Advanced Research Systems</title>
-<meta name="description" content="Chakrin supports engineering efforts aimed at reducing dependence on imported solutions by studying existing requirements, redesigning subsystems and devel" />
+<meta name="description" content="Many fielded systems still depend on imported modules that are expensive, slow to procure, restricted by export controls or simply no longer manufactured.…" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -523,6 +523,19 @@ body.page-ready header{
   .why .feat{min-height:auto}
 }
 </style>
+<style id="cap-content">
+.inner-content .body{color:#4a554e;font-size:15px;line-height:1.85;margin:0 0 16px;max-width:78ch}
+.cap-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.cap-card{border:1px solid var(--border);border-top:3px solid var(--orange);background:#fff;padding:20px 20px 18px;border-radius:6px}
+.cap-card h3{font-family:var(--h-display);font-size:17px;text-transform:uppercase;color:var(--green);margin:0 0 6px;line-height:1.2}
+.cap-card p{color:var(--muted);font-size:13.5px;line-height:1.7;margin:0}
+.cap-steps{counter-reset:st;display:flex;flex-direction:column;border-top:1px solid var(--border)}
+.cap-step{display:grid;grid-template-columns:54px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--border)}
+.cap-step::before{counter-increment:st;content:counter(st,decimal-leading-zero);font-family:var(--h-display);font-weight:700;font-size:24px;color:var(--orange);line-height:1.1}
+.cap-step b{display:block;font-size:15px;color:var(--ink);margin-bottom:3px}
+.cap-step span{color:var(--muted);font-size:14px;line-height:1.7}
+@media(max-width:640px){.cap-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body class="loading">
 <script>(function(){function revealPage(){document.body.classList.remove('loading');document.body.classList.add('page-ready');var p=document.getElementById('preloader'),m=document.getElementById('reveal-mask'),h=document.getElementById('header');if(p)p.style.display='none';if(m)m.style.display='none';if(h)h.classList.remove('pre-hidden')}window.addEventListener('load',function(){setTimeout(revealPage,250)});setTimeout(revealPage,1500) })();</script>
@@ -560,10 +573,10 @@ body.page-ready header{
               <h3>Capabilities &amp; Indigenization</h3>
               <ul>
                 <li><a href="indigenous-technology-development.html">Indigenous Technology Development</a></li>
-                <li><a href="indigenous-technology-development.html">Import Substitution &amp; Redesign</a></li>
+                <li><a href="import-substitution-redesign.html">Import Substitution &amp; Redesign</a></li>
                 <li><a href="prototype-realization.html">Prototype Realization</a></li>
-                <li><a href="prototype-realization.html">Build to Specifications</a></li>
-                <li><a href="build-to-specifications.html">Build to Print (Make in India)</a></li>
+                <li><a href="build-to-specifications.html">Build to Specifications</a></li>
+                <li><a href="build-to-print-make-in-india.html">Build to Print (Make in India)</a></li>
               </ul>
             </div>
 
@@ -571,9 +584,6 @@ body.page-ready header{
             <div class="mega-col">
               <h3>Testing &amp; Infrastructure</h3>
               <ul>
-                <li><a href="build-to-print-make-in-india.html">Antenna Test Ranges (NFTR / FFTR)</a></li>
-                <li><a href="emi-emc-test-support.html">EMI / EMC Test Support</a></li>
-                <li><a href="environmental-thermal-testing.html">Environmental &amp; Thermal Testing</a></li>
                 <li><a href="functional-electrical-validation.html">Functional &amp; Electrical Validation</a></li>
                 <li><a href="product-qualification-support.html">Product Qualification Support</a></li>
               </ul>
@@ -585,7 +595,7 @@ body.page-ready header{
               <ul>
                 <li><a href="defence-aerospace.html">Defence &amp; Aerospace</a></li>
                 <li><a href="naval-systems.html">Naval Systems</a></li>
-                <li><a href="naval-systems.html">UAVs &amp; Unmanned Systems</a></li>
+                <li><a href="uavs-unmanned-systems.html">UAVs &amp; Unmanned Systems</a></li>
                 <li><a href="telecom-radar-sensing.html">Telecom &amp; Radar Sensing</a></li>
                 <li><a href="industrial-energy-systems.html">Industrial &amp; Energy Systems</a></li>
               </ul>
@@ -614,7 +624,7 @@ body.page-ready header{
 .inner-sidebar a{display:block;padding:15px 17px;background:#f4f4f3;border-bottom:6px solid #fff;font-size:14px;font-weight:600;line-height:1.35;transition:.2s}
 .inner-sidebar a:hover{background:#e8eee8}.inner-sidebar a.active{background:#262626;color:#fff;border-left:6px solid var(--green);padding-left:11px}
 .inner-content .lead{font-size:17px;line-height:1.8;color:#3f4d44;margin:0 0 26px;max-width:76ch}
-.inner-image{width:100%;aspect-ratio:16/8.3;object-fit:cover;display:block;border:1px solid var(--border);margin:0 0 38px;background:#eef1ee}
+.inner-image{width:100%;aspect-ratio:16/8.3;object-fit:contain;display:block;border:1px solid var(--border);margin:0 0 38px;background:#fff;padding:10px}
 .inner-content h2{font-family:var(--h-display);font-size:clamp(24px,3vw,34px);line-height:1.15;color:var(--green);margin:34px 0 15px}
 .inner-content ul{margin:0;padding-left:21px}.inner-content li{margin:8px 0;color:var(--muted);font-size:14px}
 .inner-apps{display:flex;flex-wrap:wrap;gap:10px}.inner-apps span{padding:9px 13px;border:1px solid var(--border);background:#fafbfa;font-size:13px;color:#38453d}
@@ -625,8 +635,8 @@ body.page-ready header{
 @media(max-width:640px){.inner-page{padding:38px 0 65px}.inner-sidebar{grid-template-columns:1fr}.inner-image{aspect-ratio:4/2.7}.inner-content .lead{font-size:15px}.inner-next{grid-template-columns:1fr}.inner-next .next{text-align:left}}
 </style>
 
-<section class="inner-hero"><div class="container"><div class="inner-breadcrumb"><a href="index.html">Home</a><span>/</span><span>Capabilities &amp; Indigenization</span><span>/</span><b>Import Substitution &amp; Redesign</b></div><h1>Import Substitution &amp; Redesign</h1><p>Chakrin supports engineering efforts aimed at reducing dependence on imported solutions by studying existing requirements, redesigning subsystems and developing functional alternatives. The focus is on practical engineering replacement, performance, reliability, manufacturability and long-term support rather than simple component replacement.</p></div></section>
-<main class="inner-page"><div class="container inner-layout"><aside class="inner-sidebar"><div class="inner-sidebar-label">Capabilities &amp; Indigenization</div><a class="" href="indigenous-technology-development.html">Indigenous Technology Development</a><a class="active" href="indigenous-technology-development.html">Import Substitution &amp; Redesign</a><a class="" href="prototype-realization.html">Prototype Realization</a><a class="" href="prototype-realization.html">Build to Specifications</a><a class="" href="build-to-print-make-in-india.html">Build to Print (Make in India)</a></aside><article class="inner-content"><p class="lead">Chakrin supports engineering efforts aimed at reducing dependence on imported solutions by studying existing requirements, redesigning subsystems and developing functional alternatives. The focus is on practical engineering replacement, performance, reliability, manufacturability and long-term support rather than simple component replacement.</p><img class="inner-image" src="https://images.unsplash.com/photo-1581091870627-3a4b3d5f2a5a?auto=format&amp;amp;amp;fit=crop&amp;amp;amp;w=1200&amp;amp;amp;h=750&amp;amp;amp;q=85" alt="Import Substitution &amp; Redesign engineering and technology"><h2>Key Capabilities</h2><ul><li>Functional replacement of imported systems</li><li>Product redesign</li><li>Technology adaptation</li><li>Design optimization</li><li>Critical component development</li><li>Local manufacturing enablement</li><li>Lifecycle support</li></ul><h2>Applications &amp; Relevance</h2><div class="inner-apps"><span>Imported subsystem replacement</span><span>Design improvement</span><span>Localization</span><span>Engineering adaptation</span><span>Manufacturable alternatives</span></div><div class="inner-note"><strong>Engineering approach</strong><br>Chakrin connects requirements, engineering design, prototyping, testing, qualification and manufacturing support to help move technology toward practical product realization.</div><div class="inner-next"><a href="indigenous-technology-development.html">← Previous<br><small>Indigenous Technology Development</small></a><a class="next" href="prototype-realization.html">Next →<br><small>Prototype Realization</small></a></div></article></div></main>
+<section class="inner-hero"><div class="container"><div class="inner-breadcrumb"><a href="index.html">Home</a><span>/</span><span>Capabilities &amp; Indigenization</span><span>/</span><b>Import Substitution &amp; Redesign</b></div><h1>Import Substitution &amp; Redesign</h1><p>Many fielded systems still depend on imported modules that are expensive, slow to procure, restricted by export controls or simply no longer manufactured. Chakrin re-engineers these items as fit, form and function (F3) compatible indigenous replacements that drop into the existing platform.</p></div></section>
+<main class="inner-page"><div class="container inner-layout"><aside class="inner-sidebar"><div class="inner-sidebar-label">Capabilities &amp; Indigenization</div><a class="" href="indigenous-technology-development.html">Indigenous Technology Development</a><a class="active" href="import-substitution-redesign.html">Import Substitution &amp; Redesign</a><a class="" href="prototype-realization.html">Prototype Realization</a><a class="" href="build-to-specifications.html">Build to Specifications</a><a class="" href="build-to-print-make-in-india.html">Build to Print (Make in India)</a></aside><article class="inner-content"><p class="lead">Many fielded systems still depend on imported modules that are expensive, slow to procure, restricted by export controls or simply no longer manufactured. Chakrin re-engineers these items as fit, form and function (F3) compatible indigenous replacements that drop into the existing platform.</p><img class="inner-image" src="images/pcb-design.jpg" alt="Import Substitution &amp; Redesign engineering and technology"><h2>Overview</h2><p class="body">We begin with the item that is in service — its electrical behaviour, mechanical envelope, connectors, mounting and software interfaces. Using reverse engineering, available documentation and functional testing, we build a complete picture of what the replacement must do.</p><p class="body">Rather than copying an ageing design, we redesign it with current-generation components and practices. The result is a part that fits the original slot and interfaces, while often improving efficiency, reliability, maintainability and component availability.</p><h2>What We Deliver</h2><div class="cap-grid"><div class="cap-card"><h3>Reverse engineering</h3><p>Functional analysis, circuit tracing, dimensional measurement and interface characterisation of the existing imported item.</p></div><div class="cap-card"><h3>Form-fit-function redesign</h3><p>New design that matches the original mechanical envelope, connectors, pin-outs and electrical performance.</p></div><div class="cap-card"><h3>Obsolescence resolution</h3><p>Replacement of end-of-life and single-source components with available, supportable alternatives.</p></div><div class="cap-card"><h3>Performance upgrades</h3><p>Improved efficiency, power density, protection features and diagnostics where the platform allows.</p></div><div class="cap-card"><h3>PCB & schematic re-creation</h3><p>Schematic capture and multilayer PCB layout in OrCAD and KiCad, including high-speed, high-power and EMI-optimised layouts.</p></div><div class="cap-card"><h3>Equivalence testing</h3><p>Side-by-side comparison with the original unit to prove functional and interface equivalence before fielding.</p></div></div><h2>Our Approach</h2><div class="cap-steps"><div class="cap-step"><div><b>Baseline the original</b><span>Study the imported unit, available documents and in-service behaviour.</span></div></div><div class="cap-step"><div><b>Define the replacement</b><span>Agree on the interface control, performance targets and acceptance criteria.</span></div></div><div class="cap-step"><div><b>Redesign</b><span>Electrical, RF, mechanical and firmware redesign using supportable components.</span></div></div><div class="cap-step"><div><b>Validate equivalence</b><span>Test the new unit against the original and against the agreed specification.</span></div></div><div class="cap-step"><div><b>Induct & sustain</b><span>Support qualification, first-article inspection and production supply.</span></div></div></div><h2>Applications</h2><div class="inner-apps"><span>Obsolete defence electronics</span><span>Imported power supplies</span><span>RF & microwave modules</span><span>Radar and communication LRUs</span><span>Industrial control electronics</span><span>Legacy platform upgrades</span></div><div class="inner-note"><strong>Why Chakrin</strong><br>Import substitution reduces dependence on foreign suppliers, shortens repair and procurement cycles, and keeps critical platforms operational for longer.</div><div class="inner-next"><a href="indigenous-technology-development.html">← Previous<br><small>Indigenous Technology Development</small></a><a class="next" href="prototype-realization.html">Next →<br><small>Prototype Realization</small></a></div></article></div></main>
 <footer>
   <div class="container">
     <div class="foot-grid">
@@ -641,7 +651,7 @@ body.page-ready header{
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About Us</a></li>
-          <li><a href="index.html">Core Capabilities</a></li>
+          <li><a href="rf-microwave-systems.html">Core Capabilities</a></li>
           <li><a href="products.html">Products</a></li>
           <li><a href="contact.html">Contact Us</a></li>
         </ul>
@@ -662,7 +672,7 @@ body.page-ready header{
           <li><a href="defence-aerospace.html">Defence</a></li>
           <li><a href="defence-aerospace.html">Aerospace</a></li>
           <li><a href="naval-systems.html">Naval Systems</a></li>
-          <li><a href="naval-systems.html">UAV &amp; Drones</a></li>
+          <li><a href="uavs-unmanned-systems.html">UAV &amp; Drones</a></li>
           <li><a href="telecom-radar-sensing.html">Telecom</a></li>
           <li><a href="industrial-energy-systems.html">Industrial &amp; Energy</a></li>
         </ul>

@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Indigenous Technology Development | Chakrin Advanced Research Systems</title>
-<meta name="description" content="A key focus of Chakrin is the development and indigenization of critical technologies, subsystems and components. The company approaches technology self-re" />
+<meta name="description" content="Chakrin develops critical electronic, RF, power and mechanical technologies in India — from first principles through to qualified, manufacturable…" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -523,6 +523,19 @@ body.page-ready header{
   .why .feat{min-height:auto}
 }
 </style>
+<style id="cap-content">
+.inner-content .body{color:#4a554e;font-size:15px;line-height:1.85;margin:0 0 16px;max-width:78ch}
+.cap-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.cap-card{border:1px solid var(--border);border-top:3px solid var(--orange);background:#fff;padding:20px 20px 18px;border-radius:6px}
+.cap-card h3{font-family:var(--h-display);font-size:17px;text-transform:uppercase;color:var(--green);margin:0 0 6px;line-height:1.2}
+.cap-card p{color:var(--muted);font-size:13.5px;line-height:1.7;margin:0}
+.cap-steps{counter-reset:st;display:flex;flex-direction:column;border-top:1px solid var(--border)}
+.cap-step{display:grid;grid-template-columns:54px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--border)}
+.cap-step::before{counter-increment:st;content:counter(st,decimal-leading-zero);font-family:var(--h-display);font-weight:700;font-size:24px;color:var(--orange);line-height:1.1}
+.cap-step b{display:block;font-size:15px;color:var(--ink);margin-bottom:3px}
+.cap-step span{color:var(--muted);font-size:14px;line-height:1.7}
+@media(max-width:640px){.cap-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body class="loading">
 <script>(function(){function revealPage(){document.body.classList.remove('loading');document.body.classList.add('page-ready');var p=document.getElementById('preloader'),m=document.getElementById('reveal-mask'),h=document.getElementById('header');if(p)p.style.display='none';if(m)m.style.display='none';if(h)h.classList.remove('pre-hidden')}window.addEventListener('load',function(){setTimeout(revealPage,250)});setTimeout(revealPage,1500) })();</script>
@@ -559,11 +572,11 @@ body.page-ready header{
             <div class="mega-col">
               <h3>Capabilities &amp; Indigenization</h3>
               <ul>
-                <li><a href="electromechanical-integration.html">Indigenous Technology Development</a></li>
-                <li><a href="indigenous-technology-development.html">Import Substitution &amp; Redesign</a></li>
+                <li><a href="indigenous-technology-development.html">Indigenous Technology Development</a></li>
+                <li><a href="import-substitution-redesign.html">Import Substitution &amp; Redesign</a></li>
                 <li><a href="prototype-realization.html">Prototype Realization</a></li>
-                <li><a href="prototype-realization.html">Build to Specifications</a></li>
-                <li><a href="build-to-specifications.html">Build to Print (Make in India)</a></li>
+                <li><a href="build-to-specifications.html">Build to Specifications</a></li>
+                <li><a href="build-to-print-make-in-india.html">Build to Print (Make in India)</a></li>
               </ul>
             </div>
 
@@ -571,9 +584,6 @@ body.page-ready header{
             <div class="mega-col">
               <h3>Testing &amp; Infrastructure</h3>
               <ul>
-                <li><a href="build-to-print-make-in-india.html">Antenna Test Ranges (NFTR / FFTR)</a></li>
-                <li><a href="emi-emc-test-support.html">EMI / EMC Test Support</a></li>
-                <li><a href="environmental-thermal-testing.html">Environmental &amp; Thermal Testing</a></li>
                 <li><a href="functional-electrical-validation.html">Functional &amp; Electrical Validation</a></li>
                 <li><a href="product-qualification-support.html">Product Qualification Support</a></li>
               </ul>
@@ -585,7 +595,7 @@ body.page-ready header{
               <ul>
                 <li><a href="defence-aerospace.html">Defence &amp; Aerospace</a></li>
                 <li><a href="naval-systems.html">Naval Systems</a></li>
-                <li><a href="naval-systems.html">UAVs &amp; Unmanned Systems</a></li>
+                <li><a href="uavs-unmanned-systems.html">UAVs &amp; Unmanned Systems</a></li>
                 <li><a href="telecom-radar-sensing.html">Telecom &amp; Radar Sensing</a></li>
                 <li><a href="industrial-energy-systems.html">Industrial &amp; Energy Systems</a></li>
               </ul>
@@ -614,7 +624,7 @@ body.page-ready header{
 .inner-sidebar a{display:block;padding:15px 17px;background:#f4f4f3;border-bottom:6px solid #fff;font-size:14px;font-weight:600;line-height:1.35;transition:.2s}
 .inner-sidebar a:hover{background:#e8eee8}.inner-sidebar a.active{background:#262626;color:#fff;border-left:6px solid var(--green);padding-left:11px}
 .inner-content .lead{font-size:17px;line-height:1.8;color:#3f4d44;margin:0 0 26px;max-width:76ch}
-.inner-image{width:100%;aspect-ratio:16/8.3;object-fit:cover;display:block;border:1px solid var(--border);margin:0 0 38px;background:#eef1ee}
+.inner-image{width:100%;aspect-ratio:16/8.3;object-fit:contain;display:block;border:1px solid var(--border);margin:0 0 38px;background:#fff;padding:10px}
 .inner-content h2{font-family:var(--h-display);font-size:clamp(24px,3vw,34px);line-height:1.15;color:var(--green);margin:34px 0 15px}
 .inner-content ul{margin:0;padding-left:21px}.inner-content li{margin:8px 0;color:var(--muted);font-size:14px}
 .inner-apps{display:flex;flex-wrap:wrap;gap:10px}.inner-apps span{padding:9px 13px;border:1px solid var(--border);background:#fafbfa;font-size:13px;color:#38453d}
@@ -625,8 +635,8 @@ body.page-ready header{
 @media(max-width:640px){.inner-page{padding:38px 0 65px}.inner-sidebar{grid-template-columns:1fr}.inner-image{aspect-ratio:4/2.7}.inner-content .lead{font-size:15px}.inner-next{grid-template-columns:1fr}.inner-next .next{text-align:left}}
 </style>
 
-<section class="inner-hero"><div class="container"><div class="inner-breadcrumb"><a href="index.html">Home</a><span>/</span><span>Capabilities &amp; Indigenization</span><span>/</span><b>Indigenous Technology Development</b></div><h1>Indigenous Technology Development</h1><p>A key focus of Chakrin is the development and indigenization of critical technologies, subsystems and components. The company approaches technology self-reliance through engineering development, localization and practical product realization, with the objective of creating robust, manufacturable and supportable indigenous solutions.</p></div></section>
-<main class="inner-page"><div class="container inner-layout"><aside class="inner-sidebar"><div class="inner-sidebar-label">Capabilities &amp; Indigenization</div><a class="active" href="indigenous-technology-development.html">Indigenous Technology Development</a><a class="" href="indigenous-technology-development.html">Import Substitution &amp; Redesign</a><a class="" href="prototype-realization.html">Prototype Realization</a><a class="" href="build-to-specifications.html">Build to Specifications</a><a class="" href="build-to-print-make-in-india.html">Build to Print (Make in India)</a></aside><article class="inner-content"><p class="lead">A key focus of Chakrin is the development and indigenization of critical technologies, subsystems and components. The company approaches technology self-reliance through engineering development, localization and practical product realization, with the objective of creating robust, manufacturable and supportable indigenous solutions.</p><img class="inner-image" src="https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&amp;amp;amp;fit=crop&amp;amp;amp;w=1200&amp;amp;amp;h=750&amp;amp;amp;q=85" alt="Indigenous Technology Development engineering and technology"><h2>Key Capabilities</h2><ul><li>Indigenous subsystem development</li><li>Critical component development</li><li>Technology localization</li><li>Functional replacement of imported systems</li><li>Product redesign and adaptation</li><li>Local manufacturing enablement</li><li>Design optimization</li><li>Lifecycle support</li></ul><h2>Applications &amp; Relevance</h2><div class="inner-apps"><span>Technology self-reliance</span><span>Critical electronic subsystems</span><span>Localization</span><span>Product realization</span><span>Indigenous manufacturing</span></div><div class="inner-note"><strong>Engineering approach</strong><br>Chakrin connects requirements, engineering design, prototyping, testing, qualification and manufacturing support to help move technology toward practical product realization.</div><div class="inner-next"><a href="electromechanical-integration.html">← Previous<br><small>Electromechanical Integration</small></a><a class="next" href="import-substitution-redesign.html">Next →<br><small>Import Substitution &amp; Redesign</small></a></div></article></div></main>
+<section class="inner-hero"><div class="container"><div class="inner-breadcrumb"><a href="index.html">Home</a><span>/</span><span>Capabilities &amp; Indigenization</span><span>/</span><b>Indigenous Technology Development</b></div><h1>Indigenous Technology Development</h1><p>Chakrin develops critical electronic, RF, power and mechanical technologies in India — from first principles through to qualified, manufacturable hardware. Our goal is simple: give Indian defence, aerospace and industrial programmes dependable technology they own, can support locally and can evolve over the life of the platform.</p></div></section>
+<main class="inner-page"><div class="container inner-layout"><aside class="inner-sidebar"><div class="inner-sidebar-label">Capabilities &amp; Indigenization</div><a class="active" href="indigenous-technology-development.html">Indigenous Technology Development</a><a class="" href="import-substitution-redesign.html">Import Substitution &amp; Redesign</a><a class="" href="prototype-realization.html">Prototype Realization</a><a class="" href="build-to-specifications.html">Build to Specifications</a><a class="" href="build-to-print-make-in-india.html">Build to Print (Make in India)</a></aside><article class="inner-content"><p class="lead">Chakrin develops critical electronic, RF, power and mechanical technologies in India — from first principles through to qualified, manufacturable hardware. Our goal is simple: give Indian defence, aerospace and industrial programmes dependable technology they own, can support locally and can evolve over the life of the platform.</p><img class="inner-image" src="images/radomes.jpg" alt="Indigenous Technology Development engineering and technology"><h2>Overview</h2><p class="body">Indigenous development at Chakrin is not limited to building a local copy of an existing product. Our engineers study the operational requirement, the environment and the interfaces, then design a solution around components, processes and suppliers that can be sustained within India.</p><p class="body">Our multidisciplinary teams in RF & microwave, power electronics, embedded systems and mechanical engineering work under one roof. This lets us take complete subsystems — power supplies, RF front ends, radomes, enclosures and cable assemblies — from concept to production without depending on foreign design authority.</p><h2>What We Deliver</h2><div class="cap-grid"><div class="cap-card"><h3>In-house design ownership</h3><p>Complete schematics, PCB layouts, firmware, 3D models and drawings are created and owned by our team, so configuration control and future upgrades remain in India.</p></div><div class="cap-card"><h3>Critical subsystem development</h3><p>AC-DC and DC-DC power supplies, RF amplifiers, filters, couplers, waveguide components, antennas and composite radomes developed for mission-critical use.</p></div><div class="cap-card"><h3>Local supply-chain enablement</h3><p>Component and material selection that favours sustainable Indian sources, with alternates identified early to manage obsolescence and long lead times.</p></div><div class="cap-card"><h3>Engineered for harsh environments</h3><p>Designs aligned with MIL-STD-461 (EMI/EMC), MIL-STD-810 (environmental) and MIL-STD-704 (power) requirements from the first concept.</p></div><div class="cap-card"><h3>Simulation-led development</h3><p>Electromagnetic, thermal, structural (FEA) and circuit simulation (SPICE / LTspice) used to de-risk designs before hardware is built.</p></div><div class="cap-card"><h3>Long-term lifecycle support</h3><p>Documentation, spares planning, repair and upgrade support for the full service life of the equipment.</p></div></div><h2>Our Approach</h2><div class="cap-steps"><div class="cap-step"><div><b>Requirement study</b><span>Understand the mission, operating environment, interfaces and qualification standards with the customer.</span></div></div><div class="cap-step"><div><b>Architecture & design</b><span>Define the system architecture and carry out detailed electrical, RF, mechanical and thermal design.</span></div></div><div class="cap-step"><div><b>Prototype & evaluate</b><span>Build engineering models and validate performance against the specification on the bench.</span></div></div><div class="cap-step"><div><b>Qualify</b><span>Support environmental, EMI/EMC and acceptance testing to the applicable standards.</span></div></div><div class="cap-step"><div><b>Produce & support</b><span>Transfer to repeatable production with documentation, spares and lifecycle support.</span></div></div></div><h2>Applications</h2><div class="inner-apps"><span>Defence electronics</span><span>Radar & EW subsystems</span><span>Naval systems</span><span>Aerospace & UAV platforms</span><span>Missile & launcher systems</span><span>Industrial power systems</span></div><div class="inner-note"><strong>Why Chakrin</strong><br>Every indigenous programme we take up is aimed at practical self-reliance — technology that India designs, builds, maintains and improves on its own terms. <b>For India. By India.</b></div><div class="inner-next"><a href="electromechanical-integration.html">← Previous<br><small>Electromechanical Integration</small></a><a class="next" href="import-substitution-redesign.html">Next →<br><small>Import Substitution &amp; Redesign</small></a></div></article></div></main>
 <footer>
   <div class="container">
     <div class="foot-grid">
@@ -641,7 +651,7 @@ body.page-ready header{
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About Us</a></li>
-          <li><a href="index.html">Core Capabilities</a></li>
+          <li><a href="rf-microwave-systems.html">Core Capabilities</a></li>
           <li><a href="products.html">Products</a></li>
           <li><a href="contact.html">Contact Us</a></li>
         </ul>
@@ -662,7 +672,7 @@ body.page-ready header{
           <li><a href="defence-aerospace.html">Defence</a></li>
           <li><a href="defence-aerospace.html">Aerospace</a></li>
           <li><a href="naval-systems.html">Naval Systems</a></li>
-          <li><a href="naval-systems.html">UAV &amp; Drones</a></li>
+          <li><a href="uavs-unmanned-systems.html">UAV &amp; Drones</a></li>
           <li><a href="telecom-radar-sensing.html">Telecom</a></li>
           <li><a href="industrial-energy-systems.html">Industrial &amp; Energy</a></li>
         </ul>
